@@ -1,6 +1,6 @@
 # HandleVault · `fleetDial`
 
-![HandleVault fleetDial Hero Banner](assets/fleetdial.svg)
+![HandleVault fleetDial Hero Banner](asset/fleetdial.svg)
 
 [![Open Live View on GitHub Pages](https://img.shields.io/badge/Open_Live_View-GitHub_Pages-1d4ed8?style=for-the-badge&logo=github)](https://handlevault-official.github.io/fleetDial/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-0f766e?style=for-the-badge)](LICENSE)
